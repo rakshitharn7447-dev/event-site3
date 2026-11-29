@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Sarang 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<header>
+  <nav>
+    <span class="logo">Sarang 2027</span>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+    <button id="themeBtn" title="Toggle dark mode">&#9788;</button>
+  </nav>
+</header>
+<main>
+  <section class="card">
+    <h1>Online Registration Form</h1>
+    <p class="muted">Sarang 2027 &mdash; fill in your details and select your events.</p>
+    <form id="regForm" action="confirm.php" method="post">
+      <label class="lbl" for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name">
+      <label class="lbl" for="usn">USN</label>
+      <input type="text" id="usn" name="usn" placeholder="e.g. 1AB23CS045" maxlength="10">
+      <label class="lbl" for="email">Email</label>
+      <input type="text" id="email" name="email" placeholder="you@example.com">
+      <label class="lbl" for="phone">Phone Number</label>
+      <input type="text" id="phone" name="phone" placeholder="10-digit mobile number">
+      <label class="lbl" for="dept">Department</label>
+      <select id="dept" name="dept"><option value="">-- Select --</option><option>CSE</option><option>ISE</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option><option>Other</option></select>
+      <label class="lbl" for="sem">Semester</label>
+      <select id="sem" name="sem"><option value="">-- Select --</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+      <label class="lbl" for="address">Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="Your full address"></textarea>
+      <span class="lbl">Select Events (you can select many)</span>
+      <div class="pills" id="choices"></div>
+      <label class="lbl"><input type="checkbox" id="agree" style="width:auto;margin-right:8px">I agree to the rules and terms of Sarang 2027</label>
+      <p class="big">Total Fee: <span class="fee" id="fee">&#8377;0</span></p>
+      <button type="submit" class="btn">Submit</button>
+      <button type="reset" class="btn outline">Reset</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+</main>
+<footer>&copy; 2027 Sarang | YOUR COLLEGE NAME | Web Technology Lab</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
